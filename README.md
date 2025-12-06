@@ -1,6 +1,7 @@
 # 📘 CNN-Image-Classification-System
 
 This is a simple machine learning prediction API built using **Python**, **Flask**, and a **trained ML model**.
+
 It allows you to send data through **Postman** and receive prediction results instantly.
 
 ## 🚀 Features
@@ -13,6 +14,7 @@ It allows you to send data through **Postman** and receive prediction results in
 
 ## 📁 Project Structure
 
+```
 /project
 │── models
 |   |── Cats_Dogs_IMG_Classification_2.ipynb
@@ -21,6 +23,7 @@ It allows you to send data through **Postman** and receive prediction results in
 │── requirements.txt
 │── README.md
 │── License
+```
 
 ## 🧰 Technologies Used
 
@@ -33,14 +36,12 @@ It allows you to send data through **Postman** and receive prediction results in
 ## ⚙️ Installation & Setup
 
 1. Clone the repository:
-
    ```bash
    git clone https://github.com/YourUsername/CNN-Image-Classification-System.git
    cd CNN-Image-Classification-System
    ```
 
 2. Create virtual environment (optional but recommended):
-
    ```bash
    python -m venv venv
    venv\Scripts\activate   # For Windows
@@ -49,13 +50,11 @@ It allows you to send data through **Postman** and receive prediction results in
    ```
 
 3. Install dependencies:
-
    ```bash
    pip install -r requirements.txt
    ```
 
 4. Run the Flask server:
-
    ```bash
    python main.py
    ```
@@ -94,16 +93,19 @@ Server will start at:
 ### Step 4 — Send Request & Get Response
 
 Click **Send** and you’ll receive a prediction similar to:
-
+```
   {
     "prediction": "dog",
     "confidence": 0.9123
   }
+```
 or
+```
   {
   "prediction": "cat",
   "confidence": 0.7344
   }
+```
 
 ## 📄 Requirements
 
