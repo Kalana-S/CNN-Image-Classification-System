@@ -1,0 +1,53 @@
+# =============================
+# Python
+# =============================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.pkl
+*.pickle
+
+# Virtual Environments
+env/
+venv/
+.venv/
+*.swp
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# =============================
+# ML & Model Files
+# =============================
+
+# TensorFlow temporary files
+checkpoint/
+events.out.tfevents.*
+
+# =============================
+# OS / Editor Files
+# =============================
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# VS Code
+.vscode/
+
+# =============================
+# Logs
+# =============================
+*.log
+
+# =============================
+# Environment & Credentials
+# =============================
+.env
+*.env
