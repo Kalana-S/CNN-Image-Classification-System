@@ -9,7 +9,7 @@ It allows you to send data through **Postman** and receive prediction results in
 - Accepts image input through Postman
 - Returns model prediction in real time.
 - Includes example request + response
-- Easy to deploy and extend<br>
+- Easy to deploy and extend
 
 ## 📁 Project Structure
 
@@ -30,7 +30,7 @@ It allows you to send data through **Postman** and receive prediction results in
 - **Flask** – Web application framework
 - **Tensorflow, NumPy** – Data processing & ML model training
 - **Matplotlib** – Interactive plots
-- **Keras** – Model & metadata storage<br><br>
+- **Keras** – Model & metadata storage
 
 ## ⚙️ Installation & Setup
 
@@ -59,7 +59,7 @@ It allows you to send data through **Postman** and receive prediction results in
    ```
 
 Server will start at:
-👉 `http://127.0.0.1:5000`<br><br>
+👉 `http://127.0.0.1:5000`
 
 ## 📬 How to Use Postman for Prediction
 
@@ -108,11 +108,11 @@ or
 
 ## 📄 Requirements
 
-See `requirements.txt` for exact package versions.<br><br>
+See `requirements.txt` for exact package versions.
 
 ## 🤝 Contribution
 
-Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to improve.<br><br>
+Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to improve.
 
 ## 📜 License
 
