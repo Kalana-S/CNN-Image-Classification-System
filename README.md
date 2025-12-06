@@ -1,7 +1,7 @@
 # 📘 CNN-Image-Classification-System
 
 This is a simple machine learning prediction API built using **Python**, **Flask**, and a **trained ML model**.<br>
-It allows you to send data through **Postman** and receive prediction results instantly.<br>
+It allows you to send data through **Postman** and receive prediction results instantly.
 
 ## 🚀 Features
 
