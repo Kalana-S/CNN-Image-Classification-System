@@ -1,8 +1,7 @@
 # 📘 CNN-Image-Classification-System
 
-This is a simple machine learning prediction API built using **Python**, **Flask**, and a **trained ML model**.
-
-It allows you to send data through **Postman** and receive prediction results instantly.
+This is a simple machine learning prediction API built using **Python**, **Flask**, and a **trained ML model**.<br>
+It allows you to send data through **Postman** and receive prediction results instantly.<br><br>
 
 ## 🚀 Features
 
@@ -10,7 +9,7 @@ It allows you to send data through **Postman** and receive prediction results in
 - Accepts image input through Postman
 - Returns model prediction in real time.
 - Includes example request + response
-- Easy to deploy and extend
+- Easy to deploy and extend<br><br>
 
 ## 📁 Project Structure
 
@@ -31,7 +30,7 @@ It allows you to send data through **Postman** and receive prediction results in
 - **Flask** – Web application framework
 - **Tensorflow, NumPy** – Data processing & ML model training
 - **Matplotlib** – Interactive plots
-- **Keras** – Model & metadata storage
+- **Keras** – Model & metadata storage<br><br>
 
 ## ⚙️ Installation & Setup
 
@@ -60,7 +59,7 @@ It allows you to send data through **Postman** and receive prediction results in
    ```
 
 Server will start at:
-👉 `http://127.0.0.1:5000`
+👉 `http://127.0.0.1:5000`<br><br>
 
 ## 📬 How to Use Postman for Prediction
 
@@ -109,11 +108,11 @@ or
 
 ## 📄 Requirements
 
-See `requirements.txt` for exact package versions.
+See `requirements.txt` for exact package versions.<br><br>
 
 ## 🤝 Contribution
 
-Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to improve.
+Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to improve.<br><br>
 
 ## 📜 License
 
