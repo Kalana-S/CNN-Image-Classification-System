@@ -107,10 +107,10 @@ or
 ```
 ## 📸 Screenshots
 
-###Home Screen
+### Home Screen
 ![image](./img/home.png)
 
-###Prediction
+### Prediction
 ![image](./img/prediction.png)
 
 ## 📄 Requirements
@@ -128,3 +128,4 @@ Pull requests are welcome! For major changes, please open an issue first to disc
 ## 📜 License
 
 This project is licensed under the MIT License – see the `LICENSE` file for details.
+
