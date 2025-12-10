@@ -1,40 +1,56 @@
-from flask import Flask, request, jsonify
+from flask import Flask, render_template, request
 import tensorflow as tf
 import numpy as np
 from PIL import Image
+import os
 
 app = Flask(__name__)
 
-model = tf.keras.models.load_model("models/final_model.keras")
+base_model = tf.keras.applications.Xception(
+    include_top=False,
+    weights='imagenet',
+    input_shape=(128, 128, 3)
+)
+base_model.trainable = False
 
-CLASS_NAMES = ["cat", "dog"]
+model = tf.keras.Sequential([
+    base_model,
+    tf.keras.layers.GlobalAveragePooling2D(),
+    tf.keras.layers.Dense(128, activation='relu'),
+    tf.keras.layers.Dense(64, activation='relu'),
+    tf.keras.layers.Dense(1, activation='sigmoid')
+])
 
-IMAGE_SIZE = (128, 128)
+model.load_weights("models/transfer_learning_model.keras")
 
-@app.route("/", methods=["GET"])
-def home():
-    return "Cats & Dogs Classification API is running!"
+CLASS_NAMES = ["cats", "dogs"]
 
-@app.route("/predict", methods=["POST"])
-def predict():
-    if "file" not in request.files:
-        return jsonify({"error": "No file uploaded"}), 400
+def preprocess_image(image):
+    image = image.resize((128, 128))
+    image = np.array(image) / 255.0
+    image = np.expand_dims(image, axis=0)
+    return image
 
-    file = request.files["file"]
+@app.route("/", methods=["GET", "POST"])
+def index():
+    prediction = None
 
-    img = Image.open(file).convert("RGB")
-    img = img.resize(IMAGE_SIZE)
-    img_array = np.expand_dims(np.array(img) / 255.0, axis=0)
+    if request.method == "POST":
+        file = request.files["file"]
 
-    prediction = model.predict(img_array)[0][0]
+        if file:
+            image = Image.open(file)
+            image = preprocess_image(image)
 
-    label = CLASS_NAMES[1] if prediction >= 0.5 else CLASS_NAMES[0]
-    confidence = float(prediction) if prediction >= 0.5 else float(1 - prediction)
+            result = model.predict(image)
+            confidence = float(result[0][0])
 
-    return jsonify({
-        "prediction": label,
-        "confidence": round(confidence, 4)
-    })
+            if confidence > 0.5:
+                prediction = f"Dog 🐶 ({confidence*100:.2f}%)"
+            else:
+                prediction = f"Cat 🐱 ({(1-confidence)*100:.2f}%)"
+
+    return render_template("index.html", prediction=prediction)
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=5000)
+    app.run(debug=True)

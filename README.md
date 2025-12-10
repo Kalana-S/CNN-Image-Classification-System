@@ -1,23 +1,37 @@
 # 📘 CNN-Image-Classification-System
 
-This is a simple machine learning prediction API built using **Python**, **Flask**, and a **trained ML model**.<br>
-It allows you to send data through **Postman** and receive prediction results instantly.
+A modern and highly accurate Cat vs Dog Image Classification System built using:
+ - **Transfer Learning (97% accuracy)**
+ - **TensorFlow / Keras**
+ - **Flask Backend API**
+ - **HTML + CSS + JavaScript Frontend**
+
+This version provides a **full UI** where users can upload an image and instantly get predictions — no Postman required. </br></br>
 
 ## 🚀 Features
 
-- Simple and lightweight Flask API
-- Accepts image input through Postman
-- Returns model prediction in real time.
-- Includes example request + response
-- Easy to deploy and extend
+- 🧠 **Transfer Learning Model** (97% test accuracy)
+- 🖼️ **Upload image directly from browser**
+- ⚡ Real-time prediction using Flask API
+- 🎨 Clean and simple web frontend
+- 🔥 Automatically loads and preprocesses images
+- 📦 Easy to deploy anywhere (local / cloud / VPS) </br></br>
 
 ## 📁 Project Structure
 
 ```
 /project
 │── models
-|   |── Cats_Dogs_IMG_Classification_2.ipynb
-|   |── final_model.keras
+|   |── transfer_learning_model.keras
+│── notebooks
+|   |── transfer_learning.ipynb
+│── templates
+|   |── index.html
+│── static
+|   |── style.css
+│── img
+|   |── home.png
+|   |── prediction.png
 │── main.py
 │── requirements.txt
 │── README.md
@@ -26,11 +40,20 @@ It allows you to send data through **Postman** and receive prediction results in
 
 ## 🧰 Technologies Used
 
-- **Python** – Core development
-- **Flask** – Web application framework
-- **Tensorflow, NumPy** – Data processing & ML model training
-- **Matplotlib** – Interactive plots
-- **Keras** – Model & metadata storage
+- **Backend**
+  - Python
+  - Flask
+  - TensorFlow / Keras
+  - NumPy
+  - Pillow (PIL)
+
+- **Fronend**
+  - HTML5
+  - HTML5
+  - JavaScript
+
+- **ML Model**
+  - Transfer Learning using: Xception </br></br>
 
 ## ⚙️ Installation & Setup
 
@@ -58,40 +81,17 @@ It allows you to send data through **Postman** and receive prediction results in
    python main.py
    ```
 
-Server will start at:
-👉 `http://127.0.0.1:5000`
+   Server will start at:</br>
+   👉 `http://127.0.0.1:5000` </br></br>
 
-## 📬 How to Use Postman for Prediction
+## 🖼️ Using the Web Interface
 
-### Step 1 — Open Postman
-
-- Download from: `https://www.postman.com/downloads/`
-- Open the Postman app
-
-### Step 2 — Create a new POST request
-
-1. Click **New → HTTP Request**
-2. Select **POST**
-3. Enter your API URL:
-   `http://127.0.0.1:5000/predict`
-
-### Step 3 — Upload Image
-
-- In Postman:
-  **Body → form-data**
-- Add the following key–value pair:
-
-  KEY     | TYPE   | VALUE
-  --------|--------|-------------------------
-  file    | File   | (choose an image file)
-
-  - **Key must be exactly**: file
-  - **Type must be**: File
-  - Allowed formats: **.jpg**, **.jpeg**, **.png**
-
-### Step 4 — Send Request & Get Response
-
-Click **Send** and you’ll receive a prediction similar to:
+1. Open your browser
+   → `http://127.0.0.1:5000`
+2. Click **Choose Image**
+3. Select a `.jpg`, `.jpeg`, or `.png`
+4. Click Predict
+5. You will see:
 ```
   {
     "prediction": "dog",
@@ -105,14 +105,25 @@ or
   "confidence": 0.7344
   }
 ```
+## 📸 Screenshots
+
+###Home Screen
+![image](./img/home.png)
+
+###Prediction
+![image](./img/prediction.png)
 
 ## 📄 Requirements
 
-See `requirements.txt` for exact package versions.
+The `requirements.txt` file includes all necessary packages:
+ - flask
+ - tensorflow
+ - numpy
+ - pillow </br></br>
 
 ## 🤝 Contribution
 
-Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to improve.
+Pull requests are welcome! For major changes, please open an issue first to discuss what you'd like to improve. </br></br>
 
 ## 📜 License
 
